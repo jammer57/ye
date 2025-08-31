@@ -8,20 +8,24 @@
       margin: 0;
       overflow: hidden;
       background: transparent;
-      display: flex;
-      justify-content: center;
-      align-items: center;
       height: 100vh;
-      gap: 50px; /* space between stickers */
     }
 
     .sticker {
+      position: absolute;
       width: 120px;
       animation: float 3s ease-in-out infinite alternate;
     }
 
-    .sticker:nth-child(2) {
-      animation-delay: 1.5s; /* makes second sticker move opposite */
+    .left {
+      left: 20px;  /* stick to left edge */
+      bottom: 50px;
+    }
+
+    .right {
+      right: 20px; /* stick to right edge */
+      bottom: 50px;
+      animation-delay: 1.5s; /* makes right sticker move opposite */
     }
 
     @keyframes float {
@@ -31,7 +35,7 @@
   </style>
 </head>
 <body>
-  <img class="sticker" src="https://i.imgur.com/HhsL1hR.png" alt="sticker1">
-  <img class="sticker" src="https://i.imgur.com/AB0LnCo.png" alt="sticker2">
+  <img class="sticker left" src="https://i.imgur.com/HhsL1hR.png" alt="sticker1">
+  <img class="sticker right" src="https://i.imgur.com/AB0LnCo.png" alt="sticker2">
 </body>
 </html>
