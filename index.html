@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Floating Stickers</title>
+  <style>
+    body {
+      margin: 0;
+      overflow: hidden;
+      background: transparent;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      gap: 50px; /* space between stickers */
+    }
+
+    .sticker {
+      width: 120px;
+      animation: float 3s ease-in-out infinite alternate;
+    }
+
+    .sticker:nth-child(2) {
+      animation-delay: 1.5s; /* makes second sticker move opposite */
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0); }
+      100% { transform: translateY(-50px); }
+    }
+  </style>
+</head>
+<body>
+  <img class="sticker" src="https://i.imgur.com/HhsL1hR.png" alt="sticker1">
+  <img class="sticker" src="https://i.imgur.com/AB0LnCo.png" alt="sticker2">
+</body>
+</html>
